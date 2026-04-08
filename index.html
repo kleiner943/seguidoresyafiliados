@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo Exclusiva | K95TATTOO & JK Studio MB | Kleiner Suarez</title>
+    <meta name="description" content="Descuento exclusivo para seguidores y afiliados de Kleiner Suarez. K95TATTOO y JK Studio MB con precios especiales.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #050505;
+            color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .alerta-promo {
+            background: linear-gradient(90deg, #d4af37, #b8960c, #d4af37);
+            background-size: 200% auto;
+            color: #000;
+            text-align: center;
+            padding: 12px 20px;
+            font-weight: 800;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            animation: shine 3s linear infinite;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0f0f0f 100%);
+            padding: 80px 20px 60px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.05), transparent);
+            animation: shimmer 4s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .badge-exclusivo {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff006e, #8338ec);
+            color: #fff;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            animation: pulse-badge 2s ease-in-out infinite;
+            box-shadow: 0 5px 20px rgba(255, 0, 110, 0.4);
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes pulse-badge {
+            0%, 100% { transform: scale(1); box-shadow: 0 5px 20px rgba(255, 0, 110, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 8px 30px rgba(255, 0, 110, 0.6); }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #d4af37, #fff, #d4af37);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: shine 3s linear infinite;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: #aaa;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            position: relative;
+            z-index: 1;
+            line-height: 1.4;
+        }
+
+        .hero-highlight {
+            color: #d4af37;
+            font-weight: 700;
+        }
+
+        .codigo-box {
+            background: linear-gradient(145deg, #111, #1a1a1a);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            margin: 40px auto;
+            position: relative;
+            overflow: hidden;
+            animation: borderGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes borderGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(212, 175, 55, 0.6), 0 0 60px rgba(212, 175, 55, 0.2); }
+        }
+
+        .codigo-label {
+            color: #888;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .codigo {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #d4af37;
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+            letter-spacing: 5px;
+            margin: 15px 0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            user-select: all;
+        }
+
+        .codigo:hover {
+            transform: scale(1.05);
+            text-shadow: 0 0 50px rgba(212, 175, 55, 0.8);
+        }
+
+        .codigo-instruccion {
+            color: #aaa;
+            font-size: 0.95rem;
+            margin-top: 15px;
+        }
+
+        .btn-copiar {
+            display: inline-block;
+            background: linear-gradient(90deg, #d4af37, #b8960c);
+            color: #000;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            margin-top: 20px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-copiar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s;
+            z-index: -1;
+        }
+
+        .btn-copiar:hover::before {
+            left: 100%;
+        }
+
+        .btn-copiar:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.5);
+        }
+
+        .btn-copiar.copiado {
+            background: linear-gradient(90deg, #4cd964, #2ecc71);
+        }
+
+        .servicios {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #d4af37;
+            text-align: center;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            margin: 25px auto 0;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #888;
+            margin-bottom: 50px;
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+
+        .servicios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .servicio-card {
+            background: linear-gradient(145deg, #111, #1a1a1a);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid #333;
+            position: relative;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .servicio-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #d4af37, #fff, #d4af37);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+            z-index: 2;
+        }
+
+        .servicio-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .servicio-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            border-color: #d4af37;
+            box-shadow: 0 25px 50px rgba(212, 175, 55, 0.15);
+        }
+
+        .servicio-header {
+            padding: 30px;
+            border-bottom: 1px solid #333;
+        }
+
+        .servicio-marca {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .marca-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, #d4af37, #b8960c);
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+            flex-shrink: 0;
+        }
+
+        .marca-nombre {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #fff;
+        }
+
+        .marca-tagline {
+            color: #d4af37;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .servicio-body {
+            padding: 30px;
+        }
+
+        .servicio-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #222;
+        }
+
+        .servicio-item:last-child {
+            border-bottom: none;
+        }
+
+        .servicio-nombre {
+            color: #ddd;
+            font-size: 1rem;
+        }
+
+        .precio-container {
+            text-align: right;
+        }
+
+        .precio-original {
+            color: #666;
+            text-decoration: line-through;
+            font-size: 0.9rem;
+        }
+
+        .precio-descuento {
+            color: #4cd964;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .ahorro-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff006e, #8338ec);
+            color: #fff;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-left: 10px;
+        }
+
+        .servicio-footer {
+            padding: 0 30px 30px;
+        }
+
+        .btn-agendar {
+            display: block;
+            width: 100%;
+            background: linear-gradient(90deg, #d4af37, #b8960c);
+            color: #000;
+            padding: 18px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .btn-agendar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s;
+            z-index: 0;
+        }
+
+        .btn-agendar:hover::before {
+            left: 100%;
+        }
+
+        .btn-agendar:hover {
+            background: linear-gradient(90deg, #fff, #d4af37);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+            position: relative;
+        }
+
+        .instrucciones {
+            background: linear-gradient(145deg, #0f0f0f, #1a1a1a);
+            padding: 60px 20px;
+            border-top: 2px solid #333;
+            border-bottom: 2px solid #333;
+        }
+
+        .instrucciones-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .pasos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .paso {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(145deg, #111, #1a1a1a);
+            border-radius: 20px;
+            border: 2px solid #333;
+            transition: all 0.4s ease;
+        }
+
+        .paso:hover {
+            transform: translateY(-10px);
+            border-color: #d4af37;
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.1);
+        }
+
+        .paso-numero {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #d4af37, #b8960c);
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+
+        .paso h4 {
+            color: #d4af37;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .paso p {
+            color: #888;
+            font-size: 0.95rem;
+        }
+
+        .urgencia {
+            background: linear-gradient(135deg, #1a0f0f, #0f0f0f);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .urgencia-texto {
+            color: #ff6b6b;
+            font-size: 1.2rem;
+            font-weight: 600;
+            animation: pulse-text 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-text {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        footer {
+            background: #050505;
+            padding: 50px 20px 30px;
+            text-align: center;
+            border-top: 1px solid #222;
+        }
+
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .footer-links a {
+            color: #666;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #d4af37;
+        }
+
+        footer > p {
+            color: #444;
+            font-size: 0.85rem;
+            margin-top: 20px;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: #fff;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            text-decoration: none;
+            box-shadow: 0 5px 25px rgba(37, 211, 102, 0.5);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            animation: pulse-green 2s infinite;
+        }
+
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.15) rotate(10deg);
+            box-shadow: 0 8px 35px rgba(37, 211, 102, 0.7);
+        }
+
+        /* RESPONSIVE: CORREGIDO PARA IPHONE Y ANDROID */
+        @media (max-width: 768px) {
+            .hero { padding: 60px 20px 40px; }
+            .hero h1 { font-size: 2rem; }
+            .hero-subtitle { font-size: 1rem; }
+            .codigo { font-size: 2.2rem; letter-spacing: 3px; }
+            .section-title { font-size: 1.8rem; }
+            .servicios-grid { grid-template-columns: 1fr; }
+            .pasos-grid { grid-template-columns: 1fr; }
+            .whatsapp-float {
+                width: 55px;
+                height: 55px;
+                font-size: 1.8rem;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+
+    <div class="alerta-promo">
+        🔥 OFERTA EXCLUSIVA SOLO PARA SEGUIDORES Y AFILIADOS 🔥
+    </div>
+
+    <section class="hero">
+        <div class="badge-exclusivo">💎 Acceso VIP</div>
+        <h1>Beneficio Especial</h1>
+        <p class="hero-subtitle">
+            Como agradecimiento por ser parte de mi comunidad, tienes acceso a 
+            <span class="hero-highlight">precios exclusivos</span> en K95TATTOO y JK Studio MB.
+        </p>
+
+        <div class="codigo-box">
+            <div class="codigo-label">🎁 Tu Código de Descuento</div>
+            <div class="codigo" id="codigoDescuento" onclick="copiarCodigo()">KLEINERVIP20</div>
+            <p class="codigo-instruccion">
+                Copia este código y envíalo por WhatsApp al agendar tu cita.<br>
+                Válido para cualquier servicio de K95TATTOO o JK Studio MB.
+            </p>
+            <button class="btn-copiar" id="btnCopiar" onclick="copiarCodigo()">
+                📋 Copiar Código
+            </button>
+        </div>
+    </section>
+
+    <section class="servicios">
+        <h2 class="section-title">Servicios con Descuento</h2>
+        <p class="section-subtitle">Muestra este código al agendar y obtén tu precio especial</p>
+
+        <div class="servicios-grid">
+            <div class="servicio-card">
+                <div class="servicio-header">
+                    <div class="servicio-marca">
+                        <div class="marca-icon">🎨</div>
+                        <div>
+                            <div class="marca-nombre">K95TATTOO</div>
+                            <div class="marca-tagline">Arte en Piel</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="servicio-body">
+                    <div class="servicio-item">
+                        <span class="servicio-nombre">Minimalista / Línea Fina</span>
+                        <div class="precio-container">
+                            <div class="precio-original">$30</div>
+                            <div class="precio-descuento">$24 <span class="ahorro-badge">-20%</span></div>
+                        </div>
+                    </div>
+                    <div class="servicio-item">
+                        <span class="servicio-nombre">Blackwork / Punta de Pluma</span>
+                        <div class="precio-container">
+                            <div class="precio-original">$100</div>
+                            <div class="precio-descuento">$80 <span class="ahorro-badge">-20%</span></div>
+                        </div>
+                    </div>
+                    <div class="servicio-item">
+                        <span class="servicio-nombre">Realismo / Retratos</span>
+                        <div class="precio-container">
+                            <div class="precio-original">$130+</div>
+                            <div class="precio-descuento">$104+ <span class="ahorro-badge">-20%</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="servicio-footer">
+                    <a href="https://wa.me/593985037366?text=¡Hola!%20Vengo%20de%20la%20promoción%20exclusiva.%20Mi%20código%20es:%20KLEINERVIP20%20🎨" class="btn-agendar">Agendar en K95TATTOO</a>
+                </div>
+            </div>
+
+            <div class="servicio-card">
+                <div class="servicio-header">
+                    <div class="servicio-marca">
+                        <div class="marca-icon">💉</div>
+                        <div>
+                            <div class="marca-nombre">JK Studio MB</div>
+                            <div class="marca-tagline">Especialistas en Cejas</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="servicio-body">
+                    <div class="servicio-item">
+                        <span class="servicio-nombre">Microblading (En Local)</span>
+                        <div class="precio-container">
+                            <div class="precio-original">$60</div>
+                            <div class="precio-descuento">$48 <span class="ahorro-badge">-20%</span></div>
+                        </div>
+                    </div>
+                    <div class="servicio-item">
+                        <span class="servicio-nombre">Microblading (Domicilio)</span>
+                        <div class="precio-container">
+                            <div class="precio-original">$70</div>
+                            <div class="precio-descuento">$56 <span class="ahorro-badge">-20%</span></div>
+                        </div>
+                    </div>
+                    <div class="servicio-item">
+                        <span class="servicio-nombre">Microshading / Compacta</span>
+                        <div class="precio-container">
+                            <div class="precio-original">$60</div>
+                            <div class="precio-descuento">$48 <span class="ahorro-badge">-20%</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="servicio-footer">
+                    <a href="https://wa.me/593982855833?text=¡Hola!%20Vengo%20de%20la%20promoción%20exclusiva.%20Mi%20código%20es:%20KLEINERVIP20%20💉" class="btn-agendar">Agendar en JK Studio MB</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="instrucciones">
+        <div class="instrucciones-container">
+            <h2 class="section-title">¿Cómo Funciona?</h2>
+            <p class="section-subtitle">Es muy simple. Solo 3 pasos:</p>
+
+            <div class="pasos-grid">
+                <div class="paso">
+                    <div class="paso-numero">1</div>
+                    <h4>Copia el Código</h4>
+                    <p>Guarda el código KLEINERVIP20 o copia el enlace de esta página</p>
+                </div>
+                <div class="paso">
+                    <div class="paso-numero">2</div>
+                    <h4>Escríbenos</h4>
+                    <p>Contacta por WhatsApp a K95TATTOO o JK Studio MB</p>
+                </div>
+                <div class="paso">
+                    <div class="paso-numero">3</div>
+                    <h4>Muestra el Código</h4>
+                    <p>Envía el código al agendar y obtén tu 20% de descuento</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="urgencia">
+        <p class="urgencia-texto">
+            ⚠️ Esta promoción es exclusiva para seguidores y afiliados
+        </p>
+        <p style="color: #888; font-size: 0.9rem; margin-top: 10px;">
+            No válido con otras promos. Sujeto a disponibilidad de agenda.
+        </p>
+    </section>
+
+    <footer>
+        <div class="footer-brand">Kleiner Suarez</div>
+        <div class="footer-links">
+            <a href="https://instagram.com/k95tatto" target="_blank">K95TATTOO</a>
+            <a href="https://instagram.com/jkstudiomb" target="_blank">JK Studio MB</a>
+            <a href="https://instagram.com/kleinersuarez" target="_blank">@kleinersuarez</a>
+        </div>
+        <p>Guayaquil, Ecuador · Promoción válida hasta nuevo aviso</p>
+    </footer>
+
+    <a href="https://wa.me/593985037366?text=¡Hola!%20Vengo%20de%20la%20promoción%20exclusiva.%20Mi%20código%20es:%20KLEINERVIP20" class="whatsapp-float" target="_blank" title="Agendar con descuento">
+        💬
+    </a>
+
+    <script>
+        function copiarCodigo() {
+            const codigo = document.getElementById('codigoDescuento').innerText;
+            navigator.clipboard.writeText(codigo).then(function() {
+                const btn = document.getElementById('btnCopiar');
+                btn.innerHTML = '✅ ¡Copiado!';
+                btn.classList.add('copiado');
+                
+                setTimeout(function() {
+                    btn.innerHTML = '📋 Copiar Código';
+                    btn.classList.remove('copiado');
+                }, 2000);
+            });
+        }
+    </script>
+
+</body>
+</html>
